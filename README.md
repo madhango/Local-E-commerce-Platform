@@ -57,7 +57,7 @@ ecommerce-website
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/ecommerce-website.git
+git clone https://github.com/madhango/Local-E-commerce-Platform
 ```
 
 ### 2️⃣ Navigate to backend folder
