@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 50000,
+    "image": "https://png.pngtree.com/thumb_back/fh260/background/20230621/pngtree-exploring-the-internet-3d-laptop-search-image_3650834.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Headphones",
+    "price": 2000,
+    "image": "https://cdn-icons-png.flaticon.com/512/727/727245.png"
+  },
+  {
+    "id": 3,
+    "name": "Smartphone",
+    "price": 25000,
+    "image": "https://cdn-icons-png.flaticon.com/512/15/15874.png"
+  }
+]
